@@ -1,4 +1,11 @@
 package com.labs;
+
+/*Vehicle System
+Create an abstract class Vehicle.
+Declare an abstract method start().
+Create Car and Bike subclasses.
+Implement the start method differently
+*/
 abstract class Vehicle{
 	abstract void start();
 }
