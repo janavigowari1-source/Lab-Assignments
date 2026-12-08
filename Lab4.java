@@ -1,5 +1,17 @@
 package com.labs;
+/*Create Menu Driven Employee Management System using ArrayList
+- Use scanner class
+-Create class Employee with employee id, name and salary 
 
+-----Employee Management System------
+
+Press 1.Add Employee
+Press 2 Read/Display Employee Details
+Press 3: Search Employee
+Press 4. Delete Employee
+Press 5.Exit
+Enter choice:
+*/
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.Scanner;
@@ -119,7 +131,8 @@ Scanner sc=new Scanner(System.in);
 				
 			
 		}while(ch!=5);
-		
+
+		sc.close();
 
 
 	}
