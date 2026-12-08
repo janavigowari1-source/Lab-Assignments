@@ -1,5 +1,32 @@
 package com.labs;
+/*Problem Statement: Bank Management System Using Exception Handling
+Develop a Bank Management System using Java that allows users
+to perform basic banking operations such as checking account balance,
+depositing money, and withdrawing money.
+The program must implement Python exception handling to manage invalid
+inputs and banking-related errors without terminating the application
+unexpectedly.
 
+Requirements:
+1. Display a menu with the following options:
+Check Account Balance
+Deposit Money
+Withdraw Money
+Exit
+
+Allow users to deposit money into their bank account.
+Allow users to withdraw money only if sufficient balance is available.
+Do not allow negative or zero deposit/withdrawal amounts.
+Display an appropriate error message if the user enters alphabets or invalid values instead of numbers.
+Create a custom exception called InsufficientBalanceError to handle insufficient account balance.
+Use try, except, else, finally, and raise wherever required.
+The application should continue running until the user selects the Exit option.
+
+Initial Account Balance: ₹10,000
+
+Expected Outcome: The application should successfully perform banking transactions, 
+handle invalid inputs, display appropriate error messages, and prevent
+unexpected program termination.*/
 import java.util.InputMismatchException;
 import java.util.Scanner;
 class InsufficientBalanceException extends Exception {
@@ -115,7 +142,7 @@ public class Lab3Assign {
 	                System.out.println("-------------------------------");
 	            }
 	        } while (choice != 4);
-
+		sc.close();
 	}
 
 }
