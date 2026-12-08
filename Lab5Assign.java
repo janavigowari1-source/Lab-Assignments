@@ -1,5 +1,17 @@
 package com.labs;
+/*Product Billing System
 
+Create a Product class with:
+Product ID
+Product name
+Price
+Quantity
+
+Requirements:
+Accept product details.
+Calculate total price.
+Apply a 10% discount if the total exceeds ₹5,000.
+Display the final bill.*/
 import java.util.Scanner;
 
 class Product {
